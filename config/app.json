@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "Nalar",
+  "packageName": "com.nalar.app",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "file_manager"
+  ]
 }
